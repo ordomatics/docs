@@ -8,8 +8,9 @@ interface Props {
 	src: string;
 	caption?: string;
 	voice?: boolean;
+	portrait?: boolean;
 }
-const { src, caption, voice = false } = Astro.props;
+const { src, caption, voice = false, portrait = false } = Astro.props;
 
 const name = src.split("/").pop()!.replace(/\.mp4$/, "");
 const id = `clip-${name}`;
@@ -20,7 +21,7 @@ const link = new URL(`/v/${fr ? "fr" : "en"}/${name}/`, Astro.site ?? Astro.url)
 const title = caption ?? (fr ? "Tutoriel de l'éditeur Smartacus" : "Smartacus editor tutorial");
 ---
 
-<figure class="clip" id={id}>
+<figure class:list={["clip", { portrait }]} id={id}>
 	{voice ? (
 		<video src={`/editeur/${src}`} playsinline controls preload="metadata"></video>
 	) : (
@@ -39,6 +40,11 @@ const title = caption ?? (fr ? "Tutoriel de l'éditeur Smartacus" : "Smartacus e
 		width: 100%;
 		border-radius: 0.5rem;
 		border: 1px solid var(--sl-color-gray-5);
+	}
+	.clip.portrait video {
+		display: block;
+		max-width: 360px;
+		margin: 0 auto;
 	}
 	.clip figcaption {
 		margin-top: 0.4rem;
