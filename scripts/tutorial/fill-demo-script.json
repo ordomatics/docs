@@ -1,0 +1,16 @@
+{
+  "title": {"caption": "Remplir un contrat depuis son téléphone", "say": "Remplir un contrat depuis son téléphone, avec Paparasse."},
+  "scenes": [
+    {"id": "import",  "short": 4.5, "caption": "1. Importez le PDF à remplir", "say": "Importez le contrat à remplir, au format PDF."},
+    {"id": "extract", "short": 3.5, "caption": "2. « Modifier » : le texte devient modifiable", "say": "Touchez Modifier : le texte devient modifiable."},
+    {"id": "fill",    "short": 10.5, "caption": "3. Donnez vos informations et votre pièce d'identité", "short_caption": "3. Donnez vos infos et votre pièce d'identité", "say": "Donnez au Copilot vos informations et la photo de votre pièce d'identité. Il remplit les champs, comme à la main."},
+    {"id": "missing", "short": 8.5, "caption": "4. Il dit ce qui manque : confirmez le lieu et la date", "short_caption": "4. Il demande avant d'inventer", "say": "Il vous dit ce qui manque, et vous demande de confirmer ce qu'il propose, comme le lieu et la date."},
+    {"id": "sign",    "short": 7, "caption": "5. Envoyez la photo de votre signature", "say": "Envoyez la photo de votre signature : il la place dans votre colonne."},
+    {"id": "resize",  "short": 5, "caption": "6. « Un peu plus grande » : c'est fait", "say": "Trop petite ? Demandez-la un peu plus grande."},
+    {"id": "drag",    "short": 4.5, "caption": "7. Ajustez-la avec le doigt", "say": "Et ajustez sa position avec le doigt."},
+    {"id": "preview", "short": 2, "caption": "8. Aperçu, puis téléchargez le PDF", "say": "Vérifiez l'aperçu,"},
+    {"id": "export",  "short": 3, "caption": "8. Aperçu, puis téléchargez le PDF", "say": "puis téléchargez le PDF."}
+  ],
+  "result": {"caption": "Votre contrat rempli et signé", "say": "Votre contrat est rempli et signé."},
+  "end": {"caption": "paparasse.com", "say": "Essayez sur paparasse point com."}
+}
